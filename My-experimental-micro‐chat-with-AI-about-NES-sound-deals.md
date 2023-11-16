@@ -96,3 +96,5 @@ public class APU
 ```
 
 This class includes the state of each channel and a global state, which are all initialized in the constructor. It also includes methods to read from and write to APU registers, and a method to generate a sample of audio output. The actual implementation of these methods will depend on the specifics of the NES APU and the rest of your emulator.
+
+AI Chat Link: https://app.getonboardai.com/chat/mediaexplorer74/NEmu
