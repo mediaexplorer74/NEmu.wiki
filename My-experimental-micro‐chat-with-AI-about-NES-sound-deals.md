@@ -39,4 +39,60 @@ _Test your implementation_: There are a number of NES test ROMs available that c
 
 Remember that this is a complex task that will require a _good understanding of both the NES hardware and digital audio_. You might find it helpful to use a library or framework to handle some of the _lower-level details of audio programming_.
 
-_To be continued..._
+- ME:
+Write the C# code for APU class. This class should contain the state of the APU, including the state of each channel and any global state. It should also have methods to read from and write to APU registers, and a method to generate a sample of audio output.
+
+- AI:
+Here is a basic structure of the APU class. Please note that this is a simplified version and you may need to add more methods and properties based on the specific requirements of the NES APU.
+
+```
+public class APU
+{
+    // State of each channel
+    private int pulseWaveChannel1;
+    private int pulseWaveChannel2;
+    private int triangleWaveChannel;
+    private int noiseChannel;
+    private int deltaModulationChannel;
+
+    // Global state
+    private int globalState;
+
+    // Constructor
+    public APU()
+    {
+        // Initialize channels and global state
+        pulseWaveChannel1 = 0;
+        pulseWaveChannel2 = 0;
+        triangleWaveChannel = 0;
+        noiseChannel = 0;
+        deltaModulationChannel = 0;
+
+        globalState = 0;
+    }
+
+    // Method to read from APU registers
+    public int ReadRegister(int address)
+    {
+        // Add code to read from the specified address
+        // This is a placeholder
+        return 0;
+    }
+
+    // Method to write to APU registers
+    public void WriteRegister(int address, int value)
+    {
+        // Add code to write the specified value to the specified address
+    }
+
+    // Method to generate a sample of audio output
+    public int GenerateSample()
+    {
+        // Add code to generate a sample of audio output
+        // This is a placeholder
+        return 0;
+    }
+}
+```
+
+This class includes the state of each channel and a global state, which are all initialized in the constructor. It also includes methods to read from and write to APU registers, and a method to generate a sample of audio output. The actual implementation of these methods will depend on the specifics of the NES APU and the rest of your emulator.
