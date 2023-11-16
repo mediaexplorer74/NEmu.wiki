@@ -2,7 +2,7 @@
 
 AI service I used: https://app.getonboardai.com/chat/
 
-Repo to explore: mediaexplorer74/nemu
+Repo to explore: [mediaexplorer74/nemu](https://github.com/mediaexplorer74/NEmu)
 
 
 ## Our "dialogue"
